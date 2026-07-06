@@ -1,0 +1,16 @@
+candle-audio-rs
+Copyright (c) 2026 Sydney Renee / RustiestPorts
+
+The `liquid-audio` crate is a faithful native Rust port of Liquid AI's
+`liquid-audio` Python package (LFM2.5-Audio), whose source is distributed
+under the LFM Open License v1.0 (Licensor: Liquid AI, Inc.). The port was
+written line-for-line against that reference and validated with numerical
+parity tests; see crates/liquid-audio/PARITY.md and parity/GOLDENS.md.
+
+Portions integrate with Kyutai's `moshi` Rust crate (Mimi codec / Moshi
+realtime models) via its published crates.io release.
+
+The repository license (see LICENSE) covers the original Rust work in this
+repository. Rights to the LFM2-Audio model weights and to the upstream Python
+reference remain governed by Liquid AI's licensing; consult Liquid AI before
+commercial redistribution of derivative model tooling.
